@@ -1,0 +1,1 @@
+make KCONFIG_ALLCONFIG=hardware.config allnoconfig
